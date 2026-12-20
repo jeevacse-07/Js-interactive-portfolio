@@ -1,0 +1,4 @@
+node_modules/
+backend/messages.json
+.env
+.DS_Store
